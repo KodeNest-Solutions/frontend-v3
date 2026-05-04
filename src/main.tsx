@@ -5,3 +5,5 @@ export const App = () => null;
 /* render sprint summary list items */
 
 /* introduce loading state markers */
+
+/* prevent undefined summary field access */
