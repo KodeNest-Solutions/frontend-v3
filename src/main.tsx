@@ -7,3 +7,5 @@ export const App = () => null;
 /* introduce loading state markers */
 
 /* prevent undefined summary field access */
+
+/* extract helper methods for readability */
