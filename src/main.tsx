@@ -9,3 +9,5 @@ export const App = () => null;
 /* prevent undefined summary field access */
 
 /* extract helper methods for readability */
+
+/* improve error state user copy */
