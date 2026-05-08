@@ -11,3 +11,5 @@ export const App = () => null;
 /* extract helper methods for readability */
 
 /* improve error state user copy */
+
+/* note smoke test TODO for app mount */
