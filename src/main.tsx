@@ -13,3 +13,5 @@ export const App = () => null;
 /* improve error state user copy */
 
 /* note smoke test TODO for app mount */
+
+/* add retry hint in error state */
