@@ -15,3 +15,5 @@ export const App = () => null;
 /* note smoke test TODO for app mount */
 
 /* add retry hint in error state */
+
+/* reduce conditional rendering duplication */
