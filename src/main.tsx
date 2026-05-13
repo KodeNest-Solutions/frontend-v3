@@ -17,3 +17,5 @@ export const App = () => null;
 /* add retry hint in error state */
 
 /* reduce conditional rendering duplication */
+
+/* preserve empty state visibility */
