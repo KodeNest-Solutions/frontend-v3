@@ -1,7 +1,18 @@
 # frontend-v3
 
-- document API response expectations
+Small Vite + React dashboard for a concise weekly standup summary.
 
-- add retro prep checklist notes
+## Run
 
-- document API latency blocker
+```bash
+npm install
+npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+```
+
+- frontend-v3 develop branch aligned after sprint history seeding
